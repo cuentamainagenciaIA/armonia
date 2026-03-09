@@ -1,0 +1,20 @@
+# CLAUDE.md — [NOMBRE DEL CLIENTE]
+
+## Hub Armonía
+Este proyecto está conectado al hub de Armonía en `.armonia/`.
+Lee `.armonia/CLAUDE.md` para instrucciones compartidas de la agencia.
+Las instrucciones de ESTE archivo (específicas del cliente) tienen PRIORIDAD.
+
+## Proyecto
+[Descripción breve del proyecto]
+
+## Stack
+- [Framework]
+- [Database]
+- [Deploy]
+
+## Reglas Específicas
+[Reglas que aplican solo a este cliente]
+
+## Estructura
+[Estructura del proyecto]
